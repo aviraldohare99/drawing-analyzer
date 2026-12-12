@@ -24,17 +24,17 @@ A full-stack application for uploading 2D engineering blueprints, extracting str
 
 1. Start PostgreSQL:
 
-    docker compose up -d postgres
+   ``` docker compose up -d postgres```
 
 2. Run the Spring Boot backend (with `GEMINI_API_KEY` set in your environment):
 
-    ./mvnw spring-boot:run
+   ``` ./mvnw spring-boot:run```
 
 3. Run the React frontend:
 
-    cd frontend
+   ``` cd frontend
     npm install
-    npm run dev
+    npm run dev```
 
 ## Sample Blueprints & Accuracy Test
 
