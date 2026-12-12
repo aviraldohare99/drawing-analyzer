@@ -34,7 +34,7 @@ A full-stack application for uploading 2D engineering blueprints, extracting str
 
    ``` cd frontend
     npm install
-    npm run dev```
+    npm run dev ```
 
 ## Sample Blueprints & Accuracy Test
 
